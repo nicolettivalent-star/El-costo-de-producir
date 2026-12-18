@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El costo de producir · Campaña de concientización ambiental</title>
+<meta name="claude:search" content="Landing page editorial sobre el impacto ambiental de la agricultura y ganadería intensivas en Argentina. Incluye tarjetas interactivas de consecuencias, selector de regiones, cuestionario de verdadero o falso, alternativas productivas y fuentes. Estilo de revista de divulgación, verde oliva y beige.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#23241f;--mut:#5f6154;--olive:#5b6b2f;--olive2:#3f4b20;--earth:#a4673a;--sand:#e9dfca;--line:#d9ceb6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1d17;--card:#26281f;--ink:#efe9da;--mut:#b4b09f;--olive:#a3b867;--olive2:#6f8038;--earth:#d89a68;--sand:#2e3024;--line:#3d4030}}
+:root[data-theme="dark"]{--bg:#1c1d17;--card:#26281f;--ink:#efe9da;--mut:#b4b09f;--olive:#a3b867;--olive2:#6f8038;--earth:#d89a68;--sand:#2e3024;--line:#3d4030}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+h1,h2,h3,nav,button,.lbl{font-family:"Helvetica Neue",Arial,sans-serif}
+h2{font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.15;margin:.2em 0 .5em;letter-spacing:-.02em}
+h3{margin:.2em 0}
+section{padding:64px 20px;max-width:1000px;margin:auto}
+.lbl{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--earth);font-weight:700}
+p{margin:.6em 0}.mut{color:var(--mut)}
+header{position:fixed;top:0;left:0;right:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px 14px;scrollbar-width:none;align-items:center}
+nav b{font:800 .8rem Arial;letter-spacing:.1em;white-space:nowrap;margin-right:8px;color:var(--olive)}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:.85rem;padding:6px 12px;border-radius:99px;border:1px solid var(--line)}
+nav a:hover{background:var(--olive);color:#fff}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:100px 22px 48px;color:#f7f2e4;position:relative;overflow:hidden;max-width:none;background:linear-gradient(180deg,#2d3a1a 0%,#5b6b2f 45%,#a4673a 100%)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero>div{position:relative;max-width:760px;margin:0 auto;width:100%}
+.hero h1{font-size:clamp(2.6rem,13vw,6rem);line-height:.95;margin:.2em 0;letter-spacing:-.03em;font-weight:800}
+.hero p{font-size:1.15rem;max-width:34em}
+.btn{display:inline-block;background:#f6f1e7;color:#2d3a1a;padding:14px 24px;border-radius:99px;text-decoration:none;font:700 1rem Arial;border:0;cursor:pointer}
+.btn:hover{background:#fff}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-align:left;color:var(--ink);padding:0;font:inherit}
+button.card{cursor:pointer;transition:transform .2s,box-shadow .2s;width:100%}
+button.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0002}
+.card .body{padding:14px 16px 18px}.card .body p{font-size:.95rem;color:var(--mut);margin:.3em 0}
+.thumb{height:120px;display:flex;align-items:center;justify-content:center;font-size:3rem}
+.more{font:700 .8rem Arial;color:var(--olive)}
+.band{background:var(--sand);max-width:none}.band>.in{max-width:1000px;margin:auto}
+.dark{background:var(--olive2);color:#f6f1e7;max-width:none}.dark .in{max-width:1000px;margin:auto}
+dialog{border:0;border-radius:20px;max-width:560px;width:calc(100% - 28px);padding:0;background:var(--card);color:var(--ink);max-height:86vh}
+dialog::backdrop{background:#000a}
+.dh{padding:26px 22px 4px}.db{padding:0 22px 22px}
+.x{position:sticky;top:0;float:right;margin:10px;background:var(--sand);color:var(--ink);border:0;border-radius:99px;width:36px;height:36px;font-size:1.1rem;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:9px 16px;font:600 .9rem Arial;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--olive);color:#fff;border-color:var(--olive)}
+.panel{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--earth);border-radius:12px;padding:16px 18px;min-height:150px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:1rem;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--olive)}
+.opt.ok{background:#4f7a2a;color:#fff;border-color:#4f7a2a}.opt.no{background:#a4472f;color:#fff;border-color:#a4472f}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--olive);transition:width .4s}
+.quote{font-size:clamp(1.6rem,6vw,2.8rem);line-height:1.2;font-style:italic}
+.final{background:linear-gradient(180deg,#26301a,#4b5a24 60%,#8a6a3a);color:#f6f1e7;text-align:center;max-width:none;padding:100px 24px}
+.stat{padding:16px;border-left:4px solid var(--olive)}.stat b{font:700 1.05rem Arial;display:block}
+ul.src{padding-left:1.1em}ul.src li{margin:.7em 0}ul.src a{color:var(--olive);word-break:break-word}
+footer{padding:30px 20px;text-align:center;font-size:.85rem;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Secciones"><b>EL COSTO DE PRODUCIR</b><a href="#detras">Contexto</a><a href="#consecuencias">Consecuencias</a><a href="#argentina">Argentina</a><a href="#quiz">Quiz</a><a href="#alternativas">Alternativas</a><a href="#fuentes">Fuentes</a></nav></header>
+
+<section class="hero" id="inicio">
+<svg viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="none" stroke="#f6f1e7" stroke-opacity=".16" stroke-width="2"><path d="M-10 520 Q200 470 410 530"/><path d="M-10 560 Q200 510 410 575"/><path d="M-10 600 Q200 550 410 620"/><path d="M-10 640 Q200 590 410 665"/><path d="M-10 680 Q200 630 410 710"/></g><g fill="#1f2a12" fill-opacity=".55"><path d="M0 470 L30 400 L60 470Z"/><path d="M40 470 L80 380 L120 470Z"/><path d="M330 470 L360 410 L390 470Z"/></g><circle cx="300" cy="180" r="46" fill="#f6d79a" fill-opacity=".85"/></svg>
+<div><span class="lbl" style="color:#f1c9a3">Campaña de concientización ambiental</span>
+<h1>EL COSTO DE PRODUCIR</h1>
+<p>Detrás de cada producto hay un proceso. ¿Conocemos realmente su impacto?</p>
+<a class="btn" href="#detras">Descubrir el impacto ↓</a></div>
+</section>
+
+<section id="detras">
+<span class="lbl">01 · Contexto</span>
+<h2>¿Qué hay detrás de lo que producimos?</h2>
+<p>La agricultura y la ganadería <b>intensivas</b> buscan obtener la mayor cantidad posible de alimento por unidad de superficie. Suelen apoyarse en monocultivos, fertilizantes, agroquímicos, maquinaria y, en ganadería, en alta carga animal o engorde a corral.</p>
+<div class="grid g3" style="margin-top:18px">
+<div class="card"><div class="body"><h3>🌾 Por qué se usan</h3><p>Permiten producir más y a escala, y responder a la demanda interna y a los mercados externos.</p></div></div>
+<div class="card"><div class="body"><h3>📊 Por qué importan</h3><p>El sector agroindustrial es central para la economía argentina y la producción de alimentos.</p></div></div>
+<div class="card"><div class="body"><h3>⚠️ Cuándo hay problemas</h3><p>Cuando se producen sin planificar el uso del suelo, el agua y los ambientes naturales.</p></div></div>
+</div>
+<p class="mut" style="margin-top:20px"><i>No se trata de producir menos por principio, sino de entender cómo ciertas prácticas generan costos ambientales que luego pagamos todos.</i></p>
+</section>
+
+<section class="band" id="consecuencias"><div class="in">
+<span class="lbl">02 · Lo más importante</span>
+<h2>Las consecuencias ambientales</h2>
+<p class="mut">Tocá cada tarjeta para leer la explicación completa.</p>
+<div class="grid" id="cards"></div>
+</div></section>
+
+<section id="argentina">
+<span class="lbl">03 · Territorio</span>
+<h2>Argentina bajo la lupa</h2>
+<p>Elegí una región para ver qué problemáticas se asocian a ella. Son descripciones cualitativas; las cifras oficiales están en las fuentes de abajo.</p>
+<div class="chips" id="chips" role="group" aria-label="Regiones"></div>
+<div class="panel" id="regionPanel" aria-live="polite"></div>
+</section>
+
+<section class="band" id="quiz"><div class="in">
+<span class="lbl">04 · Interactivo</span>
+<h2>¿Cuánto sabemos?</h2>
+<div class="panel" id="quizBox" style="border-left-color:var(--olive)"></div>
+</div></section>
+
+<section id="alternativas">
+<span class="lbl">05 · Soluciones</span>
+<h2>¿Podemos producir de otra manera?</h2>
+<p>Existen prácticas que reducen impactos sin dejar de producir alimentos.</p>
+<div class="grid" id="alts"></div>
+</section>
+
+<section class="final" id="reflexion">
+<span class="lbl" style="color:#f1c9a3">06 · Reflexión final</span>
+<p class="quote">«Producir es necesario.<br>Cuidar lo que nos permite producir también lo es».</p>
+<p style="opacity:.85">La próxima vez que elijas, comprás o consumas un alimento, preguntate qué hay detrás.</p>
+</section>
+
+<section id="fuentes">
+<span class="lbl">07 · Referencias</span>
+<h2>Fuentes y referencias</h2>
+<p class="mut">El contenido es de divulgación y no incluye cifras propias. Para datos numéricos actualizados, consultá las publicaciones de estas instituciones.</p>
+<ul class="src">
+<li><b>IPCC</b>, Sexto Informe de Evaluación, Grupo de Trabajo III (mitigación; agricultura, silvicultura y otros usos del suelo): <a href="https://www.ipcc.ch/report/ar6/wg3/" target="_blank" rel="noopener">ipcc.ch/report/ar6/wg3</a></li>
+<li><b>FAO</b>, <i>La larga sombra del ganado</i> (Livestock's Long Shadow): <a href="https://www.fao.org/3/a0701e/a0701e00.htm" target="_blank" rel="noopener">fao.org/3/a0701e</a></li>
+<li><b>FAO</b>, Evaluación de los Recursos Forestales Mundiales: <a href="https://www.fao.org/forest-resources-assessment/en/" target="_blank" rel="noopener">fao.org/forest-resources-assessment</a></li>
+<li><b>Ministerio de Ambiente de Argentina</b>, bosques nativos y Ley 26.331: <a href="https://www.argentina.gob.ar/ambiente/bosques" target="_blank" rel="noopener">argentina.gob.ar/ambiente/bosques</a></li>
+<li><b>INTA</b>, Instituto Nacional de Tecnología Agropecuaria (suelos, sistemas silvopastoriles, manejo del pastoreo): <a href="https://www.argentina.gob.ar/inta" target="_blank" rel="noopener">argentina.gob.ar/inta</a></li>
+<li><b>INDEC</b>, Censo Nacional Agropecuario: <a href="https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-8-87" target="_blank" rel="noopener">indec.gob.ar</a></li>
+<li><b>CONICET</b>, investigaciones sobre ecosistemas argentinos: <a href="https://www.conicet.gov.ar" target="_blank" rel="noopener">conicet.gov.ar</a></li>
+</ul>
+<p class="mut" style="font-size:.9rem">Nota: los enlaces de INTA, INDEC, CONICET y Ministerio apuntan a las páginas institucionales; para citar un dato concreto, buscá la publicación específica allí.</p>
+</section>
+<footer>El costo de producir · Campaña de concientización ambiental</footer>
+
+<dialog id="dlg"><button class="x" id="dx" aria-label="Cerrar">✕</button><div class="dh"><div class="lbl" id="dk"></div><h2 id="dt" style="margin:0"></h2></div><div class="db" id="dbody"></div></dialog>
+
+<script>
+var C=[
+["🌳","Deforestación","Pérdida de bosques por expansión de la frontera agropecuaria.","Es la eliminación de bosques nativos para destinar el suelo a otros usos. Cuando los cultivos y la ganadería avanzan sobre el monte, se pierden árboles, refugio, corredores de fauna y la capacidad del bosque de regular el agua y almacenar carbono.<br><br><b>En Argentina:</b> el Gran Chaco, compartido con Paraguay y Bolivia, es una de las regiones más afectadas. La Ley de Bosques (26.331) ordena el territorio para protegerlos, aunque su cumplimiento es debatido.","linear-gradient(135deg,#6f8038,#2d3a1a)"],
+["🏜️","Erosión y degradación del suelo","El suelo fértil se pierde más rápido de lo que se forma.","La erosión es el desgaste y arrastre del suelo por el agua o el viento. El monocultivo, el laboreo inadecuado y la falta de rotación dejan el suelo desprotegido y reducen su materia orgánica.<br><br>El resultado es pérdida de nutrientes y fertilidad, y a largo plazo menor productividad: el recurso que sostiene la producción se va deteriorando.","linear-gradient(135deg,#c08a55,#7a4a25)"],
+["💧","Contaminación del agua","Fertilizantes y agroquímicos que llegan a ríos y napas.","Cuando se usan fertilizantes y agroquímicos de forma inadecuada, la lluvia puede arrastrarlos (escorrentía) hacia ríos, lagunas y napas. El exceso de nutrientes puede provocar eutrofización: crecimiento excesivo de algas que reduce el oxígeno y daña la vida acuática.<br><br>También puede afectar la calidad del agua disponible para las personas.","linear-gradient(135deg,#4f8aa0,#254a5c)"],
+["🔥","Gases de efecto invernadero","Metano, óxido nitroso y cambio de uso del suelo.","<b>Metano:</b> los rumiantes, como las vacas, lo producen en la fermentación entérica de su digestión.<br><b>Óxido nitroso:</b> se emite desde suelos agrícolas fertilizados y por el manejo del estiércol.<br><b>Uso del suelo:</b> desmontar libera el carbono almacenado en la vegetación y el suelo.<br><br>Por eso la ganadería y la agricultura se estudian como fuentes de emisiones en los informes del IPCC y la FAO.","linear-gradient(135deg,#b5653a,#5e2f1a)"],
+["🐄","Sobrepastoreo","Consumo excesivo de vegetación sin descanso para recuperarse.","Ocurre cuando el ganado consume la vegetación más rápido de lo que se regenera, o pasta de forma continua sin períodos de recuperación. Disminuye la cobertura vegetal, se compacta el suelo y se favorece la erosión.<br><br>Los pastizales se empobrecen y los ecosistemas pierden funciones, como retener agua y albergar especies.","linear-gradient(135deg,#9a9a52,#566028)"],
+["🦎","Pérdida de biodiversidad","Cuando se transforma el ambiente, las especies pierden su hogar.","Transformar ambientes naturales en cultivos o pasturas fragmenta y reduce los hábitats. Las especies que dependen de ellos disminuyen o desaparecen y los ecosistemas se alteran: cambian la polinización, el control de plagas y el ciclo de nutrientes.<br><br>La biodiversidad no es un adorno: sostiene los servicios de los que depende también la producción.","linear-gradient(135deg,#5b8a5a,#25422a)"],
+["🚰","Consumo de agua y recursos","Cuánta agua usa producir un alimento, y de dónde sale.","Producir alimentos demanda agua. Conviene distinguir el <b>agua usada directamente</b> (riego, bebida del ganado) de la <b>huella hídrica</b>, que suma toda el agua asociada al producto, incluida la que se necesitó para producir su alimento o insumos.<br><br>Una gestión inadecuada puede agotar fuentes, afectar a otros usuarios y dañar los ecosistemas.","linear-gradient(135deg,#6a9fb0,#3b5f6e)"]];
+var R={
+"Gran Chaco":["Es el foco más citado de deforestación por avance agropecuario. Se pierde bosque seco, hábitat de fauna nativa, y se alteran el agua y el clima local.","Salta, Santiago del Estero, Chaco y Formosa"],
+"Región Pampeana":["Corazón de la producción de soja y otros cultivos. Los monocultivos y el uso intensivo de agroquímicos plantean desafíos para el suelo y el agua; la rotación y la conservación del suelo son claves.","Buenos Aires, Santa Fe, Córdoba, La Pampa y Entre Ríos"],
+"Yungas y NOA":["Bosques de montaña de gran biodiversidad, presionados por la expansión agrícola en sus bordes y por el cambio de uso del suelo.","Jujuy, Salta, Tucumán y Catamarca"],
+"Delta y Mesopotamia":["Humedales muy valiosos. Las quemas y el avance de la ganadería sobre islas y pajonales afectan la biodiversidad y la calidad del aire.","Delta del Paraná, Entre Ríos y Corrientes"],
+"Patagonia":["El pastoreo ovino extensivo, si carga demasiado el pastizal, contribuye a la desertificación: pérdida de cobertura, suelo expuesto al viento.","Chubut, Santa Cruz, Río Negro y Neuquén"]};
+var Q=[
+["La ganadería puede contribuir al cambio climático.",true,"Verdadero. Emite metano por la digestión de los rumiantes y óxido nitroso por el estiércol, y puede sumar emisiones por el desmonte."],
+["La deforestación afecta únicamente a los árboles.",false,"Falso. También afecta a la fauna, al suelo, al ciclo del agua, al clima local y a las comunidades que dependen del bosque."],
+["El suelo puede perder fertilidad por prácticas agrícolas inadecuadas.",true,"Verdadero. El monocultivo, el laboreo excesivo y la falta de rotación reducen materia orgánica y nutrientes."],
+["El metano es uno de los gases emitidos por el ganado.",true,"Verdadero. Se origina en la fermentación entérica de los rumiantes."],
+["La pérdida de biodiversidad puede afectar el equilibrio de los ecosistemas.",true,"Verdadero. Cada especie cumple funciones; perderlas altera polinización, control de plagas y ciclos de nutrientes."]];
+var A=[
+["🔄","Rotación de cultivos","Alternar cultivos mejora la estructura del suelo, reduce plagas y evita agotar los mismos nutrientes."],
+["🌲","Sistemas silvopastoriles","Combinan árboles y ganado: dan sombra y forraje, protegen el suelo y conservan parte del bosque."],
+["🐂","Manejo responsable del pastoreo","Rotar los potreros y dar descanso al pastizal ayuda a mantener la cobertura vegetal."],
+["🌱","Agricultura de conservación","Mantener el suelo cubierto y reducir el laboreo disminuye la erosión y conserva la humedad."],
+["🛡️","Protección de bosques nativos","Conservar el monte mantiene biodiversidad, regula el agua y evita emisiones por desmonte."],
+["💦","Uso eficiente del agua","Riego ajustado a la necesidad y cuidado de las fuentes reducen el consumo y la contaminación."],
+["✅","Buenas prácticas","Uso adecuado de fertilizantes y agroquímicos y planificación del uso del suelo."]];
+var $=function(i){return document.getElementById(i)};
+function card(e,t,d,bg,i,btn){return '<'+(btn?'button':'div')+' class="card"'+(btn?' data-i="'+i+'"':'')+'><div class="thumb" style="background:'+bg+'">'+e+'</div><div class="body"><h3>'+t+'</h3><p>'+d+'</p>'+(btn?'<span class="more">Leer más →</span>':'')+'</div></'+(btn?'button':'div')+'>'}
+$('cards').innerHTML=C.map(function(c,i){return card(c[0],c[1],c[2],c[4+0]&&c[4],i,true)}).join('');
+$('alts').innerHTML=A.map(function(a){return card(a[0],a[1],a[2],'linear-gradient(135deg,#8a9a4a,#4b5a24)',0,false)}).join('');
+var dlg=$('dlg');
+$('cards').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var c=C[b.dataset.i];$('dk').textContent='Consecuencia ambiental';$('dt').textContent=c[1];$('dbody').innerHTML='<p>'+c[3]+'</p>';dlg.showModal()});
+$('dx').onclick=function(){dlg.close()};
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+var ch=$('chips');
+Object.keys(R).forEach(function(k,i){var b=document.createElement('button');b.className='chip';b.textContent=k;b.setAttribute('aria-pressed','false');b.onclick=function(){[].forEach.call(ch.children,function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');$('regionPanel').innerHTML='<h3>'+k+'</h3><p>'+R[k][0]+'</p><p class="mut"><small>Provincias: '+R[k][1]+'</small></p>'};ch.appendChild(b);if(i===0)b.click()});
+var qi=0,sc=0,qb=$('quizBox');
+function qShow(){if(qi>=Q.length){var m=sc===Q.length?'¡Excelente! Conocés muy bien el tema.':sc>=3?'Muy bien: tenés buenas bases.':'Ahora sabés un poco más. Revisá las tarjetas de arriba.';qb.innerHTML='<h3>Resultado: '+sc+' de '+Q.length+'</h3><p>'+m+'</p><button class="btn" style="background:var(--olive);color:#fff" id="rs">Volver a jugar</button>';$('rs').onclick=function(){qi=0;sc=0;qShow()};return}
+qb.innerHTML='<div class="lbl">Pregunta '+(qi+1)+' de '+Q.length+'</div><div class="bar"><i style="width:'+(qi/Q.length*100)+'%"></i></div><h3>'+Q[qi][0]+'</h3><button class="opt" data-v="1">Verdadero</button><button class="opt" data-v="0">Falso</button><div id="fb"></div>';
+[].forEach.call(qb.querySelectorAll('.opt'),function(b){b.onclick=function(){var ok=(b.dataset.v==='1')===Q[qi][1];if(ok)sc++;[].forEach.call(qb.querySelectorAll('.opt'),function(o){o.disabled=true;if((o.dataset.v==='1')===Q[qi][1])o.classList.add('ok')});if(!ok)b.classList.add('no');$('fb').innerHTML='<p><b>'+(ok?'¡Correcto!':'Incorrecto.')+'</b> '+Q[qi][2]+'</p><button class="btn" style="background:var(--olive);color:#fff" id="nx">'+(qi<Q.length-1?'Siguiente →':'Ver resultado')+'</button>';$('nx').onclick=function(){qi++;qShow()}}})}
+qShow();
+</script>
+</body>
+</html>
